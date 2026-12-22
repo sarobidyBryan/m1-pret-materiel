@@ -18,11 +18,11 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 | Compétence | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☐ |
-| Formulaire HTML | ☐ | ☐ | ☐ | ☐ |
-| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☐ |
-| Grille Bootstrap | ☐ | ☐ | ☐ | ☐ |
-| Tests responsive | ☐ | ☐ | ☐ | ☐ |
+| Structure d'une page HTML | ☐ | ☐ | ☐ | x |
+| Formulaire HTML | ☐ | ☐ | ☐ | x |
+| CSS (sélecteurs, boîte, priorité) | ☐ | x | ☐ | ☐ |
+| Grille Bootstrap | ☐ | x | ☐ | ☐ |
+| Tests responsive | ☐ | x | ☐ | ☐ |
 
 ---
 
@@ -32,7 +32,7 @@ Une ligne par étape, remplie pendant le travail.
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
-| | 1 | | | |
+| 17:46| 1 | squelette liste.html complete, n'a pas pu faire la validation validator.w3.org car le site ne marche pas| difficulte a trouver les balises apres body| recherche en ligne sur la liste des balises semantiques|
 | | 2 | | | |
 | | 3 | | | |
 | | 4 | | | |
@@ -43,7 +43,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 1 : à quoi sert `meta viewport` ? Pourquoi séparer `thead` et `tbody` ?**
 
-> Réponse :
+> Réponse : meta viewport adapte la largeur de la page a l'ecran et il faut separer thead et tbody pour separer les titres des colonnes du contenu du tableau
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
