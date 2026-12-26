@@ -35,7 +35,7 @@ Une ligne par étape, remplie pendant le travail.
 | 17:46| 1 | squelette liste.html complete, n'a pas pu faire la validation validator.w3.org car le site ne marche pas| difficulte a trouver les balises apres body| recherche en ligne sur la liste des balises semantiques|
 | 21:00| 2 | creation d'une formulaire avec utilisation des id et name avec verification au submit| | |
 | 21:37| 3 | Ajout de Bootstrap a la liste et au formulaire | | |
-| | 4 | | | |
+| 22:28| 4 | Test responsive et captures de la liste et du formulaire | Le tableau peut depasser sur mobile | Ajout de table-responsive |
 | | 5 | | | |
 | | 6 | | | |
 
@@ -51,7 +51,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
-> Réponse :
+> Réponse : la navigation se replie en dessous de 768 px. La classe navbar-expand-md fixe cette limite
 
 ---
 
