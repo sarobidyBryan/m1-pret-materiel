@@ -34,7 +34,7 @@ Une ligne par étape, remplie pendant le travail.
 |---|---|---|---|---|
 | 17:46| 1 | squelette liste.html complete, n'a pas pu faire la validation validator.w3.org car le site ne marche pas| difficulte a trouver les balises apres body| recherche en ligne sur la liste des balises semantiques|
 | 21:00| 2 | creation d'une formulaire avec utilisation des id et name avec verification au submit| | |
-| | 3 | | | |
+| 21:37| 3 | Ajout de Bootstrap a la liste et au formulaire | | |
 | | 4 | | | |
 | | 5 | | | |
 | | 6 | | | |
