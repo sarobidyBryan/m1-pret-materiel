@@ -36,7 +36,7 @@ Une ligne par étape, remplie pendant le travail.
 | 21:00| 2 | creation d'une formulaire avec utilisation des id et name avec verification au submit| | |
 | 21:37| 3 | Ajout de Bootstrap a la liste et au formulaire | | |
 | 22:28| 4 | Test responsive et captures de la liste et du formulaire | Le tableau peut depasser sur mobile | Ajout de table-responsive |
-| | 5 | | | |
+| 22:55 | 5 | Creation de la page detail avec la fiche et l'historique | | |
 | | 6 | | | |
 
 ### Questions posées par le TP
