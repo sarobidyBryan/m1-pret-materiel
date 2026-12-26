@@ -139,21 +139,21 @@ Pour le défi C (Tailwind), complétez la comparaison :
 
 ## 7. Bilan
 
-- **Une notion maintenant claire** :
+- **Une notion maintenant claire** : la difference entre id et name dans un formulaire.
 - **Une notion encore floue** :
 - **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) :
-- **Part du travail assistée par l'IA** (estimation en %) :
-- **Question à poser en début de séance 2** :
+- **Part du travail assistée par l'IA** (estimation en %) :15
+- **Question à poser en début de séance 2** : comment recuperer en PHP les valeurs envoyees par le formulaire ?
 
 ### Niveau perçu après la séance
 
 | Compétence | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☐ |
-| Formulaire HTML | ☐ | ☐ | ☐ | ☐ |
-| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☐ |
-| Grille Bootstrap | ☐ | ☐ | ☐ | ☐ |
-| Tests responsive | ☐ | ☐ | ☐ | ☐ |
+| Structure d'une page HTML | ☐ | ☐ | ☐ | x |
+| Formulaire HTML | ☐ | ☐ | ☐ | x |
+| CSS (sélecteurs, boîte, priorité) | ☐ | x | ☐ | ☐ |
+| Grille Bootstrap | ☐ | ☐ | x | ☐ |
+| Tests responsive | ☐ | ☐ | x | ☐ |
 
 ---
 
