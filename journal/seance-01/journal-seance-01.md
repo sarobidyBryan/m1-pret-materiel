@@ -33,7 +33,7 @@ Une ligne par étape, remplie pendant le travail.
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
 | 17:46| 1 | squelette liste.html complete, n'a pas pu faire la validation validator.w3.org car le site ne marche pas| difficulte a trouver les balises apres body| recherche en ligne sur la liste des balises semantiques|
-| | 2 | | | |
+| 21:00| 2 | creation d'une formulaire avec utilisation des id et name avec verification au submit| | |
 | | 3 | | | |
 | | 4 | | | |
 | | 5 | | | |
