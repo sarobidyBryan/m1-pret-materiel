@@ -37,7 +37,7 @@ Une ligne par étape, remplie pendant le travail.
 | 21:37| 3 | Ajout de Bootstrap a la liste et au formulaire | | |
 | 22:28| 4 | Test responsive et captures de la liste et du formulaire | Le tableau peut depasser sur mobile | Ajout de table-responsive |
 | 22:55 | 5 | Creation de la page detail avec la fiche et l'historique | | |
-| | 6 | Ajout du theme sombre avec un bouton | | |
+| 23:40| 6 | Ajout du theme sombre avec un bouton | faire changer la valeur et contenu| faire chnager a l'envenement au click|
 
 ### Questions posées par le TP
 
@@ -113,27 +113,27 @@ Pour le défi C (Tailwind), complétez la comparaison :
 
 **1. Quatre balises sémantiques de structure et leur rôle**
 
-> 
+> header contient l'en-tete, nav les liens de navigation, main le contenu principal et footer le pied de page
 
 **2. Pourquoi associer `label` et champ avec `for` et `id` ?**
 
-> 
+> Pour relier le texte au champ. Quand on clique sur le label, le champ est selectionne
 
 **3. Effet de `col-md-6` à 500 px, puis à 900 px**
 
-> 
+> A 500 px, la colonne prend toute la largeur. a 900 px, elle prend la moitie
 
 **4. Différence entre `container` et `container-fluid`**
 
-> 
+> container centre le contenu avec une largeur limitee. container-fluid prend toute la largeur disponible.
 
 **5. Priorité entre `style.css` et Bootstrap pour une même propriété**
 
-> 
+> A priorite egale, la regle chargee en dernier gagne
 
 **6. Intérêt et coût d'un framework CSS**
 
-> 
+> Un framework permet de creer une interface plus vite. cout: il faut apprendre ses classes et charger ses fichiers
 
 ---
 
