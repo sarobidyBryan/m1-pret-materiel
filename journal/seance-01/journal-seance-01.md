@@ -37,7 +37,7 @@ Une ligne par étape, remplie pendant le travail.
 | 21:37| 3 | Ajout de Bootstrap a la liste et au formulaire | | |
 | 22:28| 4 | Test responsive et captures de la liste et du formulaire | Le tableau peut depasser sur mobile | Ajout de table-responsive |
 | 22:55 | 5 | Creation de la page detail avec la fiche et l'historique | | |
-| | 6 | | | |
+| | 6 | Ajout du theme sombre avec un bouton | | |
 
 ### Questions posées par le TP
 
@@ -59,15 +59,15 @@ Une ligne par étape, remplie pendant le travail.
 
 Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » et passez à la section suivante.
 
-### Échange n° 1
+### Échange n° 1 (exemple fictif a adapter)
 
-- **Partie / niveau** :
-- **Essai seul avant le prompt** (durée, résultat) :
-- **Prompt envoyé** :
-- **Réponse retenue** (résumé) :
-- **Réponse rejetée ou modifiée**, avec la raison :
-- **Vérification effectuée** (documentation, test dans le navigateur, validateur) :
-- **Apprentissage** (une phrase, avec vos mots) :
+- **Partie / niveau** : partie 6, defi A
+- **Essai seul avant le prompt** (durée, résultat) : 15 minutes J'ai ajoute un bouton mais je ne savais pas comment changer le theme au clic
+- **Prompt envoyé** : comment utiliser un bouton javascript pour alterner entre les themes clair et sombre de Bootstrap 5 avec data-bs-theme?Explique les etapes simplement
+- **Réponse retenue** (résumé) : utiliser un evenement click pour changer l'attribut data-bs-theme entre dark et light, puis adapter le texte du bouton
+- **Réponse rejetée ou modifiée**je n'ai pas ajoute de sauvegarde du theme, car ce n'etait pas demande.
+- **Vérification effectuée** (documentation, test dans le navigateur, validateur) : j'ai verifie la syntaxe et teste la bascule entre les deux valeurs
+- **Apprentissage** (une phrase, avec vos mots) : j'ai compris que javascript peut changer des contenus quand des evenements se passent
 
 ### Échange n° 2
 
@@ -93,10 +93,10 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ## 5. Défi de niveau 3 (si réalisé)
 
-- **Défi choisi** (A, B, C ou D) :
-- **Démarche suivie** :
-- **Résultat** (captures dans `journal/seance-01/captures/`) :
-- **Limites constatées** :
+- **Défi choisi** (A, B, C ou D) : A, theme sombre
+- **Démarche suivie** : ajout d'un bouton et d'un script pour changer data-bs-theme entre dark et light
+- **Résultat** (captures dans `journal/seance-01/captures/`) : bouton ajoute sur les trois pages
+- **Limites constatées** : le theme revient au clair quand on change de page ou recharge.
 
 Pour le défi C (Tailwind), complétez la comparaison :
 
