@@ -37,7 +37,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 | 23:25| 4 | Affichage du detail et de l'historique depuis la base | | |
 | 23:40| 5 | Separation de l'en-tete et du pied de page communs | | |
 |00:05 | 6 | Recherche et tests des failles SQL et XSS sur une copie locale | | |
-| | 7 | | | |
+|00:55 | 7 | Tableau de bord avec le nombre d'equipements par etat | | |
 
 ### Questions posées par le TP
 
@@ -136,9 +136,9 @@ Message d'erreur PHP ou SQL copié exactement, avec le fichier et la ligne indiq
 
 ## 7. Défi de niveau 3 (si réalisé)
 
-- **Défi choisi** (A, B, C ou D) :
-- **Démarche suivie** :
-- **Résultat** (captures dans `journal/seance-02/captures/`) :
+- **Défi choisi** (A, B, C ou D) : D, tableau de bord
+- **Démarche suivie** : une requete avec `GROUP BY` compte les equipements par etat. Les etats sans equipement affichent 0.
+- **Résultat** (captures dans `journal/seance-02/captures/`) : le tableau affiche le nombre pour chaque etat.
 - **Limites constatées** :
 
 ---
@@ -147,27 +147,27 @@ Message d'erreur PHP ou SQL copié exactement, avec le fichier et la ligne indiq
 
 **1. Différence entre GET et POST, avec un usage de chacun dans l'application**
 
-> 
+> GET envoie les donnees dans l'URL, par exemple pour rechercher un equipement. POST envoie les donnees dans la requete, par exemple pour enregistrer un pret.
 
 **2. Pourquoi une requête préparée plutôt qu'une concaténation ?**
 
-> 
+> Une requete preparee separe les valeurs de la requete SQL et evite les injections SQL.
 
 **3. Rôle de `htmlspecialchars`, et faille évitée**
 
-> 
+> `htmlspecialchars` transforme les caracteres speciaux avant l'affichage et aide a eviter les failles XSS.
 
 **4. Pourquoi rediriger après un POST réussi ?**
 
-> 
+> Pour eviter de renvoyer le formulaire et de creer un doublon quand on actualise la page.
 
 **5. Différence entre `include` et `require`**
 
-> 
+> Si le fichier est introuvable, `include` affiche un avertissement et continue. `require` provoque une erreur et arrete le script.
 
 **6. Deux défauts de l'organisation actuelle du code (une page, un fichier)**
 
-> 
+> Le code PHP et le HTML sont melanges, donc c'est moins facile a lire. On repete aussi du code entre les pages, ce qui rend les modifications plus longues.
 
 ---
 
