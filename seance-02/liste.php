@@ -2,13 +2,23 @@
 require __DIR__ . '/inc/db.php';
 
 $pdo = connecter();
-$equipements = $pdo->query('SELECT * FROM equipements ORDER BY reference')->fetchAll();
+$recherche = trim(is_string($_GET['q'] ?? null) ? $_GET['q'] : '');
+$requete = $pdo->prepare('SELECT * FROM equipements WHERE designation LIKE ? ORDER BY reference');
+$requete->execute(['%' . $recherche . '%']);
+$equipements = $requete->fetchAll();
 $titre = 'Equipements';
 $pageActive = 'liste';
 include __DIR__ . '/inc/header.php';
 ?>
   <main class="container my-4">
     <h2>Équipements</h2>
+    <form action="liste.php" method="get" class="mb-3">
+      <label for="q" class="form-label">Rechercher un equipement</label>
+      <div class="d-flex gap-2">
+        <input type="search" class="form-control" id="q" name="q" value="<?= e($recherche) ?>">
+        <button type="submit" class="btn btn-primary">Rechercher</button>
+      </div>
+    </form>
     <div class="table-responsive">
     <table class="table table-striped table-hover">
       <thead>

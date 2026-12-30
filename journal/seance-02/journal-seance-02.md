@@ -36,7 +36,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 | 23:10| 3 | Formulaire de pret avec validation, transaction et redirection | | |
 | 23:25| 4 | Affichage du detail et de l'historique depuis la base | | |
 | 23:40| 5 | Separation de l'en-tete et du pied de page communs | | |
-| | 6 | | | |
+|00:05 | 6 | Recherche et tests des failles SQL et XSS sur une copie locale | | |
 | | 7 | | | |
 
 ### Questions posées par le TP
@@ -59,7 +59,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 **Partie 6 : une requête préparée suffit-elle à elle seule à protéger l'application ? L'échappement HTML et la requête préparée sont-ils interchangeables ?**
 
-> Réponse :
+> Réponse : la requete preparee protege les valeurs utilisees dans la requete SQL contre l'injection. pour afficher du texte dans une page HTML, il faut aussi l'echapper contre les failles XSS. les deux protections ont des roles differents et ne sont pas interchangeables
 
 ---
 
@@ -80,19 +80,19 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 ### Expérience A : injection SQL
 
-- **Requête avec concaténation** (copiez la ligne de code) :
-- **Recherche normale** (valeur saisie et résultat) :
-- **Recherche `' OR '1'='1`** : requête obtenue, résultat affiché, explication :
-- **Correction appliquée** (copiez la ligne de code) :
-- **Résultat après correction** :
+- **Requête avec concaténation** (copiez la ligne de code) : `$sql = "SELECT * FROM equipements WHERE designation LIKE '%" . $recherche . "%' ORDER BY reference";`
+- **Recherche normale** (valeur saisie et résultat) : `Raspberry` affiche Raspberry Pi 4.
+- **Recherche `' OR '1'='1`** : requete obtenue : `SELECT * FROM equipements WHERE designation LIKE '%' OR '1'='1%' ORDER BY reference`. Les 4 equipements s'affichent car `LIKE '%'` correspond a toutes les designations.
+- **Correction appliquée** (copiez la ligne de code) : `$requete = $pdo->prepare('SELECT * FROM equipements WHERE designation LIKE ? ORDER BY reference');` puis `$requete->execute(['%' . $recherche . '%']);`
+- **Résultat après correction** : aucun equipement ne correspond a cette recherche ; le texte est traite comme une valeur.
 
 ### Expérience B : faille XSS
 
-- **Ligne de code sans échappement** :
-- **Valeur enregistrée** :
-- **Comportement observé dans la page** :
-- **Explication** :
-- **Correction appliquée et résultat** :
+- **Ligne de code sans échappement** : `<?= $pret['emprunteur'] ?>`
+- **Valeur enregistrée** : `<script>alert('XSS')</script>`
+- **Comportement observé dans la page** : la balise `script` apparait brute dans le HTML renvoye. Le test a controle la reponse HTTP, sans ouvrir la page dans un navigateur.
+- **Explication** : sans echappement, le navigateur peut interpreter la balise comme du JavaScript et afficher une alerte.
+- **Correction appliquée et résultat** : `<?= e($pret['emprunteur']) ?>` ; les caracteres sont echappes dans le HTML et le script devient du texte.
 
 ---
 
