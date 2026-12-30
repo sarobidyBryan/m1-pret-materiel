@@ -35,7 +35,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 | 22:30| 2 | Affichage des equipements depuis la base avec leurs etats | | |
 | 23:10| 3 | Formulaire de pret avec validation, transaction et redirection | | |
 | 23:25| 4 | Affichage du detail et de l'historique depuis la base | | |
-| | 5 | | | |
+| 23:40| 5 | Separation de l'en-tete et du pied de page communs | | |
 | | 6 | | | |
 | | 7 | | | |
 
@@ -55,7 +55,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 **Partie 5 : combien de lignes étaient identiques entre vos pages avant la factorisation ? Quelle différence entre `include` et `require` ? Qu'y a-t-il de fragile dans le partage de variables entre fichiers ?**
 
-> Réponse :
+> Réponse : 32 lignes etaient identiques dans les trois pages. si le fichier manque, include affiche un avertissement et continue, alors que require arrete le script, donc include est bloquante. les variables doivent avoir les bons noms et etre definies avant l'inclusion, sinon le fichier inclus ne recoit pas les valeurs attendues
 
 **Partie 6 : une requête préparée suffit-elle à elle seule à protéger l'application ? L'échappement HTML et la requête préparée sont-ils interchangeables ?**
 
