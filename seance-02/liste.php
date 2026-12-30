@@ -1,3 +1,9 @@
+<?php
+require __DIR__ . '/inc/db.php';
+
+$pdo = connecter();
+$equipements = $pdo->query('SELECT * FROM equipements ORDER BY reference')->fetchAll();
+?>
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -11,15 +17,15 @@
   <header>
     <nav class="navbar navbar-expand-md bg-body-tertiary">
       <div class="container">
-        <a class="navbar-brand" href="index.html">Prêt de matériel</a>
+        <a class="navbar-brand" href="index.php">Prêt de matériel</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Afficher la navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navigation">
           <div class="navbar-nav">
-            <a class="nav-link" href="index.html">Accueil</a>
-            <a class="nav-link active" href="liste.html" aria-current="page">Équipements</a>
-            <a class="nav-link" href="formulaire.html">Nouveau prêt</a>
+            <a class="nav-link" href="index.php">Accueil</a>
+            <a class="nav-link active" href="liste.php" aria-current="page">Équipements</a>
+            <a class="nav-link" href="formulaire.php">Nouveau prêt</a>
           </div>
           <button id="theme-bouton" class="btn btn-outline-secondary ms-md-auto" type="button">Theme sombre</button>
         </div>
@@ -36,22 +42,26 @@
         </tr>
       </thead>
       <tbody>
-        <tr>
-          <td>VP-001</td><td>Vidéoprojecteur</td><td><span class="badge text-bg-success">Disponible</span></td>
-          <td><a class="btn btn-outline-primary btn-sm" href="detail.html">Voir</a></td>
-        </tr>
-        <tr>
-          <td>VP-002</td><td>Moniteur</td><td><span class="badge text-bg-warning">Prêté</span></td>
-          <td><a class="btn btn-outline-primary btn-sm" href="detail.html">Voir</a></td>
-        </tr>
-        <tr>
-          <td>VP-003</td><td>Imprimante</td><td><span class="badge text-bg-danger">En panne</span></td>
-          <td><a class="btn btn-outline-primary btn-sm" href="detail.html">Voir</a></td>
-        </tr>
-        <tr>
-          <td>VP-004</td><td>Onduleur</td><td><span class="badge text-bg-warning">Prêté</span></td>
-          <td><a class="btn btn-outline-primary btn-sm" href="detail.html">Voir</a></td>
-        </tr>
+        <?php if (!$equipements): ?>
+          <tr><td colspan="4">Aucun équipement</td></tr>
+        <?php else: ?>
+          <?php foreach ($equipements as $eq): ?>
+            <?php
+            $couleur = match ($eq['etat']) {
+                'Disponible' => 'success',
+                'Prêté' => 'warning',
+                'En panne' => 'danger',
+                default => 'secondary',
+            };
+            ?>
+            <tr>
+              <td><?= e($eq['reference']) ?></td>
+              <td><?= e($eq['designation']) ?></td>
+              <td><span class="badge text-bg-<?= e($couleur) ?>"><?= e($eq['etat']) ?></span></td>
+              <td><a class="btn btn-outline-primary btn-sm" href="detail.php?id=<?= (int) $eq['id'] ?>">Voir</a></td>
+            </tr>
+          <?php endforeach; ?>
+        <?php endif; ?>
       </tbody>
     </table>
     </div>
