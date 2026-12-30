@@ -34,7 +34,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 | 21:41| 1 | Creation de la base, connexion et test de l'initialisation | | |
 | 22:30| 2 | Affichage des equipements depuis la base avec leurs etats | | |
 | 23:10| 3 | Formulaire de pret avec validation, transaction et redirection | | |
-| | 4 | | | |
+| 23:25| 4 | Affichage du detail et de l'historique depuis la base | | |
 | | 5 | | | |
 | | 6 | | | |
 | | 7 | | | |
@@ -51,7 +51,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 **Partie 3 : que se passe-t-il à l'actualisation (F5) après un enregistrement ? Le résultat serait-il le même sans redirection ?**
 
-> Réponse : apres la redirection, actualiser recharge la liste sans enregistrer un autre pret. Sans redirection, le navigateur pourrait renvoyer le formulaire et creer un doublon.
+> Réponse : apres la redirection, actualiser recharge la page detail sans enregistrer un autre pret. Sans redirection, le navigateur pourrait renvoyer le formulaire et creer un doublon.
 
 **Partie 5 : combien de lignes étaient identiques entre vos pages avant la factorisation ? Quelle différence entre `include` et `require` ? Qu'y a-t-il de fragile dans le partage de variables entre fichiers ?**
 

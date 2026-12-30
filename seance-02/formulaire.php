@@ -54,7 +54,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $requete = $pdo->prepare('INSERT INTO prets (equipement_id, emprunteur, email, date_sortie, date_retour_prevue, remarques) VALUES (?, ?, ?, ?, ?, ?)');
                 $requete->execute([(int) $equipement, $emprunteur, $email, $dateSortie, $dateRetour, $remarques]);
                 $pdo->commit();
-                header('Location: liste.php');
+                header('Location: detail.php?id=' . (int) $equipement);
                 exit;
             }
         } catch (PDOException $exception) {
