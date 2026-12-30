@@ -33,7 +33,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 |---|---|---|---|---|
 | 21:41| 1 | Creation de la base, connexion et test de l'initialisation | | |
 | 22:30| 2 | Affichage des equipements depuis la base avec leurs etats | | |
-| | 3 | | | |
+| 23:10| 3 | Formulaire de pret avec validation, transaction et redirection | | |
 | | 4 | | | |
 | | 5 | | | |
 | | 6 | | | |
@@ -51,7 +51,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 **Partie 3 : que se passe-t-il à l'actualisation (F5) après un enregistrement ? Le résultat serait-il le même sans redirection ?**
 
-> Réponse :
+> Réponse : apres la redirection, actualiser recharge la liste sans enregistrer un autre pret. Sans redirection, le navigateur pourrait renvoyer le formulaire et creer un doublon.
 
 **Partie 5 : combien de lignes étaient identiques entre vos pages avant la factorisation ? Quelle différence entre `include` et `require` ? Qu'y a-t-il de fragile dans le partage de variables entre fichiers ?**
 
@@ -67,12 +67,12 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 | Test | Résultat observé | Conforme au cahier des charges ? |
 |---|---|---|
-| Formulaire vide | | |
-| E-mail invalide | | |
-| Retour antérieur à la sortie | | |
-| Prêt valide : prêt enregistré, état de l'équipement modifié | | |
-| Actualisation (F5) après enregistrement | | |
-| Équipement déjà prêté, valeur du champ modifiée dans les outils de développement | | |
+| Formulaire vide | Les erreurs sont affichees | Oui |
+| E-mail invalide | L'adresse est refusee, les valeurs sont conservees | Oui |
+| Retour antérieur à la sortie | Une erreur est affichee | Oui |
+| Prêt valide : prêt enregistré, état de l'équipement modifié | Pret enregistre et equipement passe a Prete | Oui |
+| Actualisation (F5) après enregistrement | Rechargement de la liste simule par deux requetes GET, sans doublon | Oui |
+| Équipement déjà prêté, valeur du champ modifiée dans les outils de développement | Envoi simule avec un identifiant deja prete : refuse | Oui |
 
 ---
 
