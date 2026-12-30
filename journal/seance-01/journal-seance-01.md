@@ -5,10 +5,10 @@
 | **Numéro ETU** | ETU003293|
 | **Nom et prénom** | RAINIZAFINDRAKOTO Ray Bryan Sarobidy|
 | **Date** | 22/12/2026|
-| **Durée réelle** | |
+| **Durée réelle** | 3h|
 | **Dépôt public** | https://github.com/sarobidyBryan/m1-pret-materiel|
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
-| **Dernier commit** | |
+| **Dernier commit** | 0232c18073c5ad5f6ca0f123316a1bfb8f76f571|
 
 ---
 
