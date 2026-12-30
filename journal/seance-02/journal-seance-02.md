@@ -173,33 +173,33 @@ Message d'erreur PHP ou SQL copié exactement, avec le fichier et la ligne indiq
 
 ## 9. Bilan
 
-- **Une notion maintenant claire** :
-- **Une notion encore floue** :
-- **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) :
-- **Part du travail assistée par l'IA** (estimation en %) :
+- **Une notion maintenant claire** : la difference entre une requete preparee et l'echappement HTML.
+- **Une notion encore floue** : le fonctionnement des transactions en cas d'erreur.
+- **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) : a revoir, `seance-02/formulaire.php`, ligne 40, avec `ctype_digit` et l'operateur `? :`.
+- **Part du travail assistée par l'IA** (estimation en %) : environ 80 %.
 - **Trois répétitions ou défauts repérés dans mon code actuel** (pour la séance 3) :
-  1.
-  2.
-  3.
-- **Question à poser en début de séance 3** :
+  1. Le PHP et le HTML sont melanges dans les pages.
+  2. Le formulaire contient beaucoup de validation et de traitement dans un seul fichier.
+  3. Les requetes SQL sont reparties dans plusieurs pages.
+- **Question à poser en début de séance 3** : comment mieux organiser le code et separer les requetes SQL des pages ?
 
 ### Niveau perçu après la séance
 
 | Compétence | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|
-| Écrire du SQL (CREATE, INSERT, SELECT) | ☐ | ☐ | ☐ | ☐ |
-| Connexion et requêtes avec PDO | ☐ | ☐ | ☐ | ☐ |
-| Requêtes préparées | ☐ | ☐ | ☐ | ☐ |
-| Traitement d'un formulaire POST | ☐ | ☐ | ☐ | ☐ |
-| Échappement et failles XSS | ☐ | ☐ | ☐ | ☐ |
+| Écrire du SQL (CREATE, INSERT, SELECT) | ☐ | ☐ | ☐ | x |
+| Connexion et requêtes avec PDO | ☐ | ☐ | x | ☐ |
+| Requêtes préparées | ☐ | ☐ | ☐ | x |
+| Traitement d'un formulaire POST | ☐ | ☐ | ☐ | x |
+| Échappement et failles XSS | ☐ | ☐ | x | ☐ |
 
 ---
 
 ## 10. Liste de contrôle avant rendu
 
-- [ ] `php init.php` recrée la base sans erreur
-- [ ] Numéro ETU renseigné en tête de journal
-- [ ] Journal placé dans `journal/seance-02/` du dépôt public
-- [ ] Captures dans `journal/seance-02/captures/`
-- [ ] Sources placées dans `seance-02/`, fichier `.sqlite` non versionné, commits poussés
+- [x] `php init.php` recrée la base sans erreur
+- [x] Numéro ETU renseigné en tête de journal
+- [x] Journal placé dans `journal/seance-02/` du dépôt public
+- [x] Captures dans `journal/seance-02/captures/`
+- [x] Sources placées dans `seance-02/`, fichier `.sqlite` non versionné, commits poussés
 - [ ] Tag `seance-02` créé et poussé
